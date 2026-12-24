@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Ethio ServiceHub</title>
+  <meta name="description" content="Send a service request or get in touch.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="logo" href="index.html"><b>✓</b> Ethio <span>ServiceHub</span></a>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="contact.html" aria-current="page">Contact</a></nav>
+      <button type="button" class="theme-btn">Dark mode</button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-head"><div class="wrap"><p class="eyebrow">Contact</p><h1>Request a service</h1><p>Tell us what you need.</p></div></section>
+    <section class="section"><div class="wrap split top">
+      <form class="card" id="contact-form" novalidate>
+        <p class="note">Demo form: it checks your entries but does not send anything.</p>
+        <label for="name">Full name</label><input id="name" autocomplete="name" aria-describedby="name-error"><p class="error" id="name-error"></p>
+        <label for="contact">Email or phone</label><input id="contact" aria-describedby="contact-error"><p class="error" id="contact-error"></p>
+        <label for="service">Service</label><select id="service" aria-describedby="service-error"><option value="">Choose a service</option><option>Electrical Services</option><option>Plumbing</option><option>Automotive &amp; Mechanic</option><option>Computer &amp; IT</option><option>Phone &amp; Tablet Repair</option><option>Cleaning &amp; Housekeeping</option><option>Home Appliance Repair</option><option>Carpentry &amp; Woodwork</option><option>Painting &amp; Finishing</option><option>Construction &amp; Masonry</option><option>Tutoring &amp; Education</option><option>Photography &amp; Video</option><option>Join as a provider</option><option>Other</option></select><p class="error" id="service-error"></p>
+        <label for="message">Message</label><textarea id="message" rows="5" maxlength="1000" aria-describedby="message-error"></textarea><p class="error" id="message-error"></p>
+        <button type="submit" class="btn">Send request</button>
+        <p class="success" role="status" id="success"></p>
+      </form>
+      <aside class="card">
+        <h2>Get in touch with the developer</h2>
+        <p>✉️ <a href="mailto:kebedegeleta942@gmail.com">kebedegeleta942@gmail.com</a></p>
+        <p>💼 <a href="https://www.linkedin.com/in/geleta-kebede-65b005352" target="_blank" rel="noopener">LinkedIn</a></p>
+        <p>💻 <a href="https://github.com/kebedegeleta942-bot" target="_blank" rel="noopener">GitHub</a></p>
+        <p>📍 Adama, Ethiopia</p>
+      </aside>
+    </div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div><p class="logo"><b>✓</b> Ethio <span>ServiceHub</span></p><p>Find, book, done. Local services in Adama and beyond.</p></div>
+      <nav aria-label="Footer"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="contact.html" aria-current="page">Contact</a></nav>
+      <p>Front-end demo built by Geleta Kebede for the Synent Technologies internship.</p>
+    </div>
+  </footer>
+</body>
+</html>

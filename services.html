@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services | Ethio ServiceHub</title>
+  <meta name="description" content="Browse twelve categories of local services.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="logo" href="index.html"><b>✓</b> Ethio <span>ServiceHub</span></a>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html" aria-current="page">Services</a><a href="contact.html">Contact</a></nav>
+      <button type="button" class="theme-btn">Dark mode</button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-head"><div class="wrap"><p class="eyebrow">Services</p><h1>All services</h1><p>Search or filter, then flip a card to see details.</p></div></section>
+    <section class="section"><div class="wrap">
+      <div class="tools">
+        <label class="sr-only" for="search">Search services</label>
+        <input id="search" type="search" placeholder="Search, e.g. plumbing or laptop">
+        <div class="filters" role="group" aria-label="Filter by type">
+          <button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="home" aria-pressed="false">Home</button><button type="button" data-filter="tech" aria-pressed="false">Tech &amp; auto</button><button type="button" data-filter="build" aria-pressed="false">Building</button><button type="button" data-filter="learn" aria-pressed="false">Learning &amp; media</button>
+        </div>
+      </div>
+      <p id="count" role="status"></p>
+      <ul class="grid" id="services">
+        <li data-group="home" data-name="electrical services residential and commercial wiring, breaker repairs, solar setup and generator maintenance.">
+        <div class="flip" tabindex="0"><div class="flip-in">
+          <div class="face front"><span class="icon" aria-hidden="true">⚡</span><h3>Electrical Services</h3><p class="hint">Hover or tap</p></div>
+          <div class="face back"><p>Residential and commercial wiring, breaker repairs, solar setup and generator maintenance.</p><a class="btn small" href="contact.html?service=Electrical%20Services">Request</a></div>
+        </div></div>
+        </li>
+        <li data-group="home" data-name="plumbing pipe leaks, drainage, water tank installation, pump repair and sanitary fixtures.">
+        <div class="flip" tabindex="0"><div class="flip-in">
+          <div class="face front"><span class="icon" aria-hidden="true">🔧</span><h3>Plumbing</h3><p class="hint">Hover or tap</p></div>
+          <div class="face back"><p>Pipe leaks, drainage, water tank installation, pump repair and sanitary fixtures.</p><a class="btn small" href="contact.html?service=Plumbing">Request</a></div>
+        </div></div>
+        </li>
+        <li data-group="tech" data-name="automotive & mechanic vehicle diagnostics, engine tune-up, brake systems and roadside assistance.">
+        <div class="flip" tabindex="0"><div class="flip-in">
+          <div class="face front"><span class="icon" aria-hidden="true">🚗</span><h3>Automotive & Mechanic</h3><p class="hint">Hover or tap</p></div>
+          <div class="face back"><p>Vehicle diagnostics, engine tune-up, brake systems and roadside assistance.</p><a class="btn small" href="contact.html?service=Automotive%20%26%20Mechanic">Request</a></div>
+        </div></div>
+        </li>
+        <li data-group="tech" data-name="computer & it pc and laptop repair, software setup, office networking and printers.">
+        <div class="flip" tabindex="0"><div class="flip-in">
+          <div class="face front"><span class="icon" aria-hidden="true">💻</span><h3>Computer & IT</h3><p class="hint">Hover or tap</p></div>
+          <div class="face back"><p>PC and laptop repair, software setup, office networking and printers.</p><a class="btn small" href="contact.html?service=Computer%20%26%20IT">Request</a></div>
+        </div></div>
+        </li>
+        <li data-group="tech" data-name="phone & tablet repair screen replacement, battery upgrades, charging port fixes and software.">
+        <div class="flip" tabindex="0"><div class="flip-in">
+          <div class="face front"><span class="icon" aria-hidden="true">📱</span><h3>Phone & Tablet Repair</h3><p class="hint">Hover or tap</p></div>
+          <div class="face back"><p>Screen replacement, battery upgrades, charging port fixes and software.</p><a class="btn small" href="contact.html?service=Phone%20%26%20Tablet%20Repair">Request</a></div>
+        </div></div>
+        </li>
+        <li data-group="home" data-name="cleaning & housekeeping deep home cleaning, office sanitation, sofa and carpet washing.">
+        <div class="flip" tabindex="0"><div class="flip-in">
+          <div class="face front"><span class="icon" aria-hidden="true">✨</span><h3>Cleaning & Housekeeping</h3><p class="hint">Hover or tap</p></div>
+          <div class="face back"><p>Deep home cleaning, office sanitation, sofa and carpet washing.</p><a class="btn small" href="contact.html?service=Cleaning%20%26%20Housekeeping">Request</a></div>
+        </div></div>
+        </li>
+        <li data-group="home" data-name="home appliance repair refrigerators, washing machines, tv screens, electric stoves and injera mitads.">
+        <div class="flip" tabindex="0"><div class="flip-in">
+          <div class="face front"><span class="icon" aria-hidden="true">🔌</span><h3>Home Appliance Repair</h3><p class="hint">Hover or tap</p></div>
+          <div class="face back"><p>Refrigerators, washing machines, TV screens, electric stoves and injera mitads.</p><a class="btn small" href="contact.html?service=Home%20Appliance%20Repair">Request</a></div>
+        </div></div>
+        </li>
+        <li data-group="build" data-name="carpentry & woodwork custom furniture, door and window installation, kitchen cabinets.">
+        <div class="flip" tabindex="0"><div class="flip-in">
+          <div class="face front"><span class="icon" aria-hidden="true">🪚</span><h3>Carpentry & Woodwork</h3><p class="hint">Hover or tap</p></div>
+          <div class="face back"><p>Custom furniture, door and window installation, kitchen cabinets.</p><a class="btn small" href="contact.html?service=Carpentry%20%26%20Woodwork">Request</a></div>
+        </div></div>
+        </li>
+        <li data-group="build" data-name="painting & finishing interior and exterior painting, waterproof sealing and gypsum finishes.">
+        <div class="flip" tabindex="0"><div class="flip-in">
+          <div class="face front"><span class="icon" aria-hidden="true">🖌️</span><h3>Painting & Finishing</h3><p class="hint">Hover or tap</p></div>
+          <div class="face back"><p>Interior and exterior painting, waterproof sealing and gypsum finishes.</p><a class="btn small" href="contact.html?service=Painting%20%26%20Finishing">Request</a></div>
+        </div></div>
+        </li>
+        <li data-group="build" data-name="construction & masonry masonry, tile fitting, metal welding and concrete work.">
+        <div class="flip" tabindex="0"><div class="flip-in">
+          <div class="face front"><span class="icon" aria-hidden="true">🏗️</span><h3>Construction & Masonry</h3><p class="hint">Hover or tap</p></div>
+          <div class="face back"><p>Masonry, tile fitting, metal welding and concrete work.</p><a class="btn small" href="contact.html?service=Construction%20%26%20Masonry">Request</a></div>
+        </div></div>
+        </li>
+        <li data-group="learn" data-name="tutoring & education math, physics, english, coding and national exam preparation.">
+        <div class="flip" tabindex="0"><div class="flip-in">
+          <div class="face front"><span class="icon" aria-hidden="true">📚</span><h3>Tutoring & Education</h3><p class="hint">Hover or tap</p></div>
+          <div class="face back"><p>Math, physics, English, coding and national exam preparation.</p><a class="btn small" href="contact.html?service=Tutoring%20%26%20Education">Request</a></div>
+        </div></div>
+        </li>
+        <li data-group="learn" data-name="photography & video weddings, product photography, family portraits and drone footage.">
+        <div class="flip" tabindex="0"><div class="flip-in">
+          <div class="face front"><span class="icon" aria-hidden="true">📷</span><h3>Photography & Video</h3><p class="hint">Hover or tap</p></div>
+          <div class="face back"><p>Weddings, product photography, family portraits and drone footage.</p><a class="btn small" href="contact.html?service=Photography%20%26%20Video">Request</a></div>
+        </div></div>
+        </li>
+      </ul>
+    </div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div><p class="logo"><b>✓</b> Ethio <span>ServiceHub</span></p><p>Find, book, done. Local services in Adama and beyond.</p></div>
+      <nav aria-label="Footer"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html" aria-current="page">Services</a><a href="contact.html">Contact</a></nav>
+      <p>Front-end demo built by Geleta Kebede for the Synent Technologies internship.</p>
+    </div>
+  </footer>
+</body>
+</html>
