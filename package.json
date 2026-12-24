@@ -1,0 +1,5 @@
+{
+  "name": "synent-task7-multipage-geleta",
+  "private": true,
+  "scripts": { "dev": "npx --yes vite --open" }
+}
